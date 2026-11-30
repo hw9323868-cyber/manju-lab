@@ -18,6 +18,35 @@
 
 ---
 
+## 如何安装
+
+### 方式一：命令行（10 秒）
+
+```bash
+git clone https://github.com/hw9323868-cyber/manju-lab.git ~/.workbuddy/skills/manju
+```
+
+重启 WorkBuddy，说一句「写个漫剧：你的想法」即可触发。
+
+### 方式二：手动下载
+
+1. 点仓库右上角 **Code → Download ZIP**，下载并解压
+2. 把解压后的文件夹改名为 `manju`
+3. 移到 `~/.workbuddy/skills/` 目录下（最终路径：`~/.workbuddy/skills/manju/SKILL.md`）
+4. 重启 WorkBuddy
+
+### 验证安装
+
+在 WorkBuddy 里输入「写个漫剧」，如果它开始问你故事设定，说明装好了。
+
+### 更新到最新版
+
+```bash
+cd ~/.workbuddy/skills/manju && git pull
+```
+
+---
+
 ## 文件导航
 
 | 文件 | 作用 | 什么时候看 |
